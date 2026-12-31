@@ -4,7 +4,9 @@
     name: nginx
     state: restarted
     enabled: true
-  when: docker_test is not defined
+  # sa-php-fpm persists docker_test as a fact on every run, which made the
+  # old `is not defined` check skip the restart outside docker too.
+  when: not docker_test | default(false)
   become: true
   tags:
     - nginx
