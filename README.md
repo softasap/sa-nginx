@@ -1,7 +1,7 @@
 sa-nginx
 ========
 
-[![Build Status](https://travis-ci.org/softasap/sa-nginx.svg?branch=master)](https://travis-ci.org/softasap/sa-nginx)
+[![Build Status](https://github.com/softasap/sa-nginx/workflows/CI/badge.svg?event=push)](https://github.com/softasap/sa-nginx/actions?query=workflow%3ACI)
 
 
 Basic role for nginx based deployments (like MEAN stack)
